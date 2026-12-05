@@ -133,9 +133,9 @@ export const Footer = props => {
               <div className='w-full px-4 md:w-1/3 lg:w-1/2'>
                 <div className='my-1 flex flex-wrap justify-center md:justify-end items-center gap-x-3'>
                   <p className='text-base text-gray-7'>
-                    Designed and Developed by
+                    Designed and Developed by Mola Craft
                     <a
-                      href='https://github.com/notionnext-org/NotionNext'
+                      href=''
                       rel='nofollow noopner noreferrer'
                       target='_blank'
                       className='px-1 text-gray-1 hover:underline'>
