@@ -134,12 +134,14 @@ export const Footer = props => {
                 <div className='my-1 flex flex-wrap justify-center md:justify-end items-center gap-x-3'>
                   <p className='text-base text-gray-7'>
                     Designed and Developed by 
+
                    // <a
                    //   href=''
                       rel='nofollow noopner noreferrer'
                    //   target='_blank'
                       className='px-1 text-gray-1 hover:underline'>
-                      Molacraft // {starterConfig('VERSION')}
+                      Molacraft 
+                  // {starterConfig('VERSION')}
                   //  </a>
                   </p>
                   <AnalyticsBusuanzi />
